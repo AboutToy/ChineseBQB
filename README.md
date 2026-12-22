@@ -1,3 +1,10 @@
+## Fork 同步记录 · 2026-12-22
+
+- 同步前的 Fork 提交为 [`228851b6a69f107705387dd176d23635e7f9f002`](https://github.com/zhaoolee/ChineseBQB/commit/228851b6a69f107705387dd176d23635e7f9f002)。
+- 本次更新区间内未确认可用的稳定版本标签，保留同步前的提交作为回溯点。
+
+----
+
 [![](https://img.shields.io/badge/ChineseBQB-READEME-brightgreen)](https://github.com/zhaoolee/ChineseBQB)
 
 ## Chinese sticker pack / 中国的表情包
