@@ -1,4 +1,40 @@
-./_config.yml
+# macOS and local editor files.
 .DS_Store
 .idea/
+.settings/
+
+# Hugo output and image cache; regenerate from the BQB source folders.
+/.hugo-generated/
+/.hugo-cache/
+/.hugo_build.lock
+/public-hugo/
+/maker/dist/
+/maker/test-results/
+/maker/playwright-report/
+
+# Local Python environments and caches.
+/.venv/
+/.venv-site/
+__pycache__/
+*.py[cod]
+
+# Retired local npm dependencies and private publishing settings.
 node_modules/
+/diy_config.txt
+up.js
+
+# Retired exports and legacy site paths must not return via git add .
+/*[Bb][Qq][Bb].zip
+/_config.yml
+/CNAME
+/index.html
+/db.json
+/chinesebqb_github.json
+/chinesebqb_v2fy.json
+/chinesebqb-md/
+/themes/
+/source/
+/scaffolds/
+/docs/
+/cdn/
+/static/
